@@ -60,6 +60,10 @@ Infrastructure Automation Engineer focused on Linux platforms, networking and re
 
 ## Education
 
+### Computer Science — LIT | 2017–2020
+
+### Software Engineering — Yandex University | 2017–2022
+
 ### DevOps Bootcamp — Nitzanim, Atid | 2026
 
 - Hands-on DevOps training in Linux, networking, cloud infrastructure and containers, with Terraform, Ansible, Docker, GitHub Actions and AWS.
