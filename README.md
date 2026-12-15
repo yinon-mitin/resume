@@ -4,6 +4,6 @@ DevOps / Site Reliability Engineer: Linux, networking, VPN infrastructure and re
 
 - [Web resume](https://yinon-mitin.github.io/resume/)
 - [Markdown resume](resume.md)
-- [Download PDF](resume.pdf)
+- [Download PDF](Yinon-Mitin-CV.pdf)
 
 The web, Markdown and PDF versions share the same professional content.
