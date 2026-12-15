@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="t d">
+  <title id="t">Yinon Mitin, DevOps / Site Reliability Engineer</title>
+  <desc id="d">Banner: Linux, networking, VPN infrastructure, infrastructure as code</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#182430"/>
+      <stop offset="1" stop-color="#245c80"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="320" rx="14" fill="url(#bg)"/>
+  <rect width="1280" height="320" rx="14" fill="url(#grid)"/>
+
+  <!-- node mesh: a quiet nod to multi-node infrastructure -->
+  <g stroke="#8fc1e3" stroke-opacity="0.35" stroke-width="1.5" fill="none">
+    <path d="M1010 90L1110 60L1210 120L1150 200L1040 220Z"/>
+    <path d="M1010 90L1150 200M1110 60L1040 220M1210 120L1040 220"/>
+  </g>
+  <g fill="#8fc1e3">
+    <circle cx="1010" cy="90" r="7"/>
+    <circle cx="1110" cy="60" r="7"/>
+    <circle cx="1210" cy="120" r="7"/>
+    <circle cx="1150" cy="200" r="7"/>
+    <circle cx="1040" cy="220" r="7"/>
+  </g>
+  <g fill="#ffffff" fill-opacity="0.9">
+    <circle cx="1010" cy="90" r="2.5"/>
+    <circle cx="1110" cy="60" r="2.5"/>
+    <circle cx="1210" cy="120" r="2.5"/>
+    <circle cx="1150" cy="200" r="2.5"/>
+    <circle cx="1040" cy="220" r="2.5"/>
+  </g>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="72" y="128" fill="#ffffff" font-size="64" font-weight="700" letter-spacing="-1">Yinon Mitin</text>
+    <text x="74" y="176" fill="#cfe3f1" font-size="28" font-weight="500">DevOps / Site Reliability Engineer</text>
+    <text x="74" y="226" fill="#8fc1e3" font-size="18" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Linux · Networking · VPN infrastructure · Ansible · Terraform · Kubernetes · AWS</text>
+    <text x="74" y="266" fill="#ffffff" fill-opacity="0.55" font-size="17">Tel Aviv, IL</text>
+  </g>
+</svg>
